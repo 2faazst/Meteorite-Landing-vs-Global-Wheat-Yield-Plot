@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Meteorite Landings & Wheat Yield Map (1961-2013)</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css" />
+  <!-- style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="map"></div>
+  <div id="controls">
+    <label for="yearSlider">Year: <span id="yearLabel">1961</span></label>
+    <input type="range" id="yearSlider" min="1961" max="2013" value="1961" />
+  </div>
+
+  <!-- Storytelling Sidebar -->
+  <div id="story">
+    <div class="story-step" onclick="storyIntro()">Introduction</div>
+    <div class="story-step" onclick="focusUSA()">Focus on USA</div>
+    <div class="story-step" onclick="focusEurope()">Focus on Europe</div>
+    <div class="story-step" onclick="focusIndia()">Focus on India</div>
+    <div class="story-step" onclick="playTimeline()">Play Timeline</div>
+    <div class="story-step" onclick="endTour()">Conclusion</div>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js"></script>
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/papaparse@5.4.1/papaparse.min.js"></script>
+  <script src="mw.js"></script>
+</body>
+</html>
